@@ -20,10 +20,14 @@ Webブラウザを使った早押しボタンアプリです。URL共有する�
 
 ## ローカルで起動する(Node)
 
+nvm を使う場合は、先にプロジェクトのルートで `nvm install` を実行してください。
+
+```sh
+npm ci
+PORT=3000 node index.js
 ```
-> npm install && node index.js
-// http://localhost:801
-```
+
+ブラウザで http://localhost:3000 を開きます。
 
 ## 背景画像
 Background images provided by Lorem Picsum

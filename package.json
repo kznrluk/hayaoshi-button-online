@@ -3,6 +3,9 @@
   "version": "1.1.1",
   "description": "Webブラウザ上で早押しボタンが遊べるWebアプリ",
   "main": "index.js",
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.15.1"
+  },
   "scripts": {},
   "repository": {
     "type": "git",
@@ -15,8 +18,9 @@
   },
   "homepage": "https://github.com/kznrluk/hayaoshi-button-online#readme",
   "dependencies": {
-    "express": "5.2.1",
-    "socket.io": "4.8.3",
-    "uuid": "14.0.0"
+    "express": "5.3.0",
+    "semver": "7.8.6",
+    "socket.io": "4.8.4",
+    "uuid": "14.0.3"
   }
 }

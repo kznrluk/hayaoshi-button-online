@@ -1,3 +1,11 @@
+const satisfies = require('semver/functions/satisfies');
+const { engines } = require('./package.json');
+
+if (!satisfies(process.versions.node, engines.node)) {
+    console.error(`Unsupported Node.js ${process.version}. Please use Node.js ${engines.node}.`);
+    process.exit(1);
+}
+
 const express = require('express');
 const Rooms = require('./Session/Rooms');
 const app = express();
